@@ -5,7 +5,7 @@ This independent number-theory project asks how sampling at primes affects the a
 
 ## Research synthesis for review · 29 November 2026
 
-*Retracing a Zeta Curve* extends the prime-window outline to Smith-chart coordinates, repeated zero crossings, Fourier winding, and two-focus geometry. It reproduces the shuffled-gap control and sets out four experiments for further review. The held-out prime prediction test remains open.
+*Retracing a Zeta Curve* extends the prime-window outline to Smith-chart coordinates, repeated zero crossings, Fourier winding, and two-focus geometry. It reproduces the shuffled-gap control and sets out four experiments for further review. Mathematical companions A–C give the explicit prime-power formula, two-phase recovery determinant, branch and projection calculus, and winding conventions. The held-out prime prediction test remains open.
 
 [Read the synthesis (PDF)](Zeta_Navigation.pdf) · [Download the editable manuscript (Word)](Zeta_Navigation.docx)
 
