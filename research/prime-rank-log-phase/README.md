@@ -3,6 +3,12 @@
 
 This independent number-theory project asks how sampling at primes affects the ability to distinguish two oscillatory contributions associated with zeros of the Riemann zeta function. The proposed contribution is a reproducible comparison of sampling coordinates. The zero phases and the inverse function theorem are established ingredients. Priority and empirical performance remain open.
 
+## Research synthesis for review · 29 November 2026
+
+*Retracing a Zeta Curve* extends the prime-window outline to Smith-chart coordinates, repeated zero crossings, Fourier winding, and two-focus geometry. It reproduces the shuffled-gap control and sets out four experiments for further review. The held-out prime prediction test remains open.
+
+[Read the synthesis (PDF)](Zeta_Navigation.pdf) · [Download the editable manuscript (Word)](Zeta_Navigation.docx)
+
 ## Two coordinates for one event
 For the nth prime p_n, retain both n and p_n. The step from 7 to 11 advances the rank by one and the integer coordinate by four. In logarithmic coordinates u_n = log(p_n), the same step has length log(11/7). For a zero ρ_j = 1/2 + iγ_j on the critical line, define θ_j(u) = γ_j u − arg(ρ_j). Its unwrapped phase increment between consecutive primes is exactly γ_j log(p_{n+1}/p_n). This identity also holds for any positive increasing sequence after substituting its events. Evidence for prime-specific structure therefore requires a control sequence.
 
