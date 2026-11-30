@@ -28,6 +28,8 @@ For the 168 primes through 1000, the median was 2.9413. Across 200 seeded shuffl
 
 ## Generalized window criterion and a falsifiable next-prime test
 
+See section 3a on page 4 of the [manuscript](Zeta_Navigation.pdf) for the reviewed local and finite-gap decision rules.
+
 ### Can the observables distinguish the candidate gaps?
 
 Let $\mathbf y(x)$ be the chosen measurements, for example normalized wave displacement and slope. Let $J_x$ be their Jacobian with respect to the phase vector. A cutoff such as $\kappa_2(J_x)<10$ describes relative sensitivity across directions. Even $J=0.001I$ has condition number one, so a condition-number cutoff alone gives no minimum detectable change.
@@ -46,7 +48,7 @@ $
 d_p(a,b)=\left\|\Sigma_p^{-1/2}\big[\mathbf y(p+a)-\mathbf y(p+b)\big]\right\|_2 .
 $
 
-For example, at $p=101$, compare offsets 2 and 6 by evaluating the same observables at 103 and 107. If their distance exceeds $\tau$, the signatures are distinguishable. The distance is symmetric, so it gives no preference between the candidates. A prediction requires a separate ranking rule.
+For example, at $p=101$, compare offsets 2 and 6 by evaluating the same observables at 103 and 107. If their distance is at least $\tau$, the signatures are distinguishable. The distance is symmetric, so it gives no preference between the candidates. A prediction requires a separate ranking rule.
 
 ### Does the phase information help locate the next prime?
 
